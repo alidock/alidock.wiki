@@ -1,6 +1,4 @@
-# 🐳 Using alidock
-
-[alidock](https://github.com/alidock/alidock) is a community-contributed tool that provides users
+🐳 [alidock](https://github.com/alidock/alidock) is a community-contributed tool that provides users
 with a consistent environment and precompiled builds. It is our recommended way to install and use
 ALICE software on your computer, as it makes support and your life easier.
 
