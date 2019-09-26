@@ -195,8 +195,8 @@ installation completely by running, from within an alidock session:
 
 ```bash
 cd ~/.sw
-shopt -s extglob       # enable shell negative matches
-echo rm -rf !(MIRROR)  # remove all except MIRROR
+shopt -s extglob  # enable shell negative matches
+rm -rf !(MIRROR)  # remove all except MIRROR
 ```
 
 `~/.sw/MIRROR` is the place where all the source code of all the packages is stored. **You don't
