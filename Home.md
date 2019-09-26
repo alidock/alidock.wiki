@@ -67,8 +67,9 @@ Click now the **Advanced** tab and you will see the following window:
 
 <center><img src="images/docker-macos-vm.png" width="500"></center>
 
-Set the number of CPUs to the maximum allowed by your Mac, and at least 4 GiB of memory. You may
-want to add even more memory in case you have troubles running some software.
+Set the number of CPUs to the maximum allowed by your Mac, and at least 4 GiB of memory (8 GiB
+recommended). In some cases you may need even more RAM, especially at compile time, if you notice
+that your build jobs crash with errors like "internal compiler error" or "out of memory".
 
 You need to press the **Apply & Restart** button to apply the settings.
 
