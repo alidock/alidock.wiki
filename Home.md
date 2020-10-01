@@ -1,6 +1,5 @@
 🐳 [alidock](https://github.com/alidock/alidock) is a community-contributed tool that provides users
-with a consistent environment and precompiled builds. It is our recommended way to install and use
-ALICE software on your computer, as it makes support and your life easier.
+with a consistent environment and precompiled builds.
 
 ⚠️  Even if you prefer not using alidock for some reason, **alidock may be a "last resort" option when
 the installation does not work any longer** on your main operating system. alidock provides users
